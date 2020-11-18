@@ -10,6 +10,6 @@ TODO
 
 ### Playback positions unexpectedly jumps when pausing
 
-This is a known issue with VBR MP3 files which is yet to be fixed.
+This is a [known issue](/prologueapp/Prologue/issues/1) with VBR MP3 files which is yet to be fixed.
 
-Suggested workaround: Re-encode to a different format, preferably with CBR (see Supported formats)
+Suggested workaround: Re-encode to a different format, preferably with CBR (see [[File Formats|File-Formats]])
