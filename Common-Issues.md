@@ -1,3 +1,10 @@
+Table of Contents
+=================
+
+* [My book isn't showing up in Prologue](#my-book-isnt-showing-up-in-prologue)
+* [Embedded chapters aren't working](#embedded-chapters-arent-working)
+* [Playback positions unexpectedly jumps when pausing](#playback-positions-unexpectedly-jumps-when-pausing)
+
 ### My book isn't showing up in Prologue
 
 TODO
