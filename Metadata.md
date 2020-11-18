@@ -55,7 +55,7 @@ There are two ways of adding chapters to your audiobooks, that Prologue supports
 *TODO: desciption/info*
 
 Prologue also supports nested chapters (subchapters)!  
-By [embedding chapters](#wiki_embedded_chapters) in your multi-file-audiobook's tracks, you can further subdivide your chapters into subchapters. This can be useful for e.g. books that are structured into acts which also have chapters or for grouping multiple books of a series's season into a single audiobooks while still preserving the individual books' chapters.
+By [embedding chapters](#embedded-chapters) in your multi-file-audiobook's tracks, you can further subdivide your chapters into subchapters. This can be useful for e.g. books that are structured into acts which also have chapters or for grouping multiple books of a series's season into a single audiobooks while still preserving the individual books' chapters.
 
 # Cover artwork
 
@@ -74,7 +74,7 @@ There are many tools which allow you to embed an image into your media file, whi
 
 `ffmpeg -i <media file> -i <cover file> -map_metadata 0 -map 0:a -map 1 -c copy -disposition:1 attached_pic <new media output file>`
 
-Replace *<media file>*, *<cover file>* and *<new media output file>*` with their respective file paths.  
+Replace `<media file>`, `<cover file>` and `<new media output file>` with their respective file paths.  
 This command will create a new file containing the first audio stream and all\* metadata from the original media file plus the specified cover image, without re-encoding (i.e. without any quality loss). Previous embedded cover images will be replaced.
 
 \* Some special metadata tags like sort-title/sort-album may be lost.  
@@ -86,7 +86,7 @@ At best, perform this step before adding metadata or confirm afterwards that non
 
 `AtomicParsley <media file> --artwork REMOVE_ALL --artwork <cover file> --output <new media output file>`
 
-Replace *<media file>*, *<cover file>* and *<new media output file>* with their respective file paths.  
+Replace `<media file>`, `<cover file>` and `<new media output file>` with their respective file paths.  
 This command will create a copy of the media file additionally containing the specified cover image, without re-encoding (i.e. without any quality loss). Previous embedded cover images will be replaced (`--artwork REMOVE_ALL`).
 
 *TODO: add more tools*
