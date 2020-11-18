@@ -1,3 +1,18 @@
+Table of Contents
+=================
+
+* [Supported Metadata](#supported-metadata)
+* [Chapters](#chapters)
+  * [Embedded Chapters](#embedded-chapters)
+    * [M4B / MP4](#m4b--mp4)
+    * [MP3](#mp3)
+    * [Using FFmpeg / FFmetadata](#using-ffmpeg--ffmetadata)
+    * [Multi\-file](#multi-file)
+* [Cover artwork](#cover-artwork)
+  * [iTunes / Apple Music on macOS](#itunes--apple-music-on-macos)
+  * [FFmpeg](#ffmpeg)
+  * [AtomicParsley](#atomicparsley)
+
 # Supported Metadata
 
 **Prologue** | **Tag Name** | **FFmetadata** | **MP4 atom** | **MP3 tag**
