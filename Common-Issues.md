@@ -3,7 +3,8 @@ Table of Contents
 
 * [My book isn't showing up in Prologue](#my-book-isnt-showing-up-in-prologue)
 * [Embedded chapters aren't working](#embedded-chapters-arent-working)
-* [Playback positions unexpectedly jumps when pausing](#playback-positions-unexpectedly-jumps-when-pausing)
+* [Playback position unexpectedly jumps when pausing](#playback-position-unexpectedly-jumps-when-pausing)
+* [The app isn't translated into my language!](#the-app-isnt-translated-into-my-language)
 
 ### My book isn't showing up in Prologue
 
@@ -13,10 +14,14 @@ TODO
 
 TODO
 
-(see Embedded Chapters)
+(see [[Embedded Chapters|Metadata#embedded-chapters]])
 
-### Playback positions unexpectedly jumps when pausing
+### Playback position unexpectedly jumps when pausing
 
 This is a [known issue](/prologueapp/Prologue/issues/1) with VBR MP3 files which is yet to be fixed.
 
 Suggested workaround: Re-encode to a different format, preferably with CBR (see [[File Formats|File-Formats]])
+
+### The app isn't translated into my language!
+
+If you'd like to help, the translation project is [here](https://crowdin.com/project/prismprologue).
