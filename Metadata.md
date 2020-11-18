@@ -7,11 +7,12 @@ Table of Contents
     * [M4B / MP4](#m4b--mp4)
     * [MP3](#mp3)
     * [Using FFmpeg / FFmetadata](#using-ffmpeg--ffmetadata)
-    * [Multi\-file](#multi-file)
+  * [Chapters through multiple files](#chapters-through-multiple-files)
 * [Cover artwork](#cover-artwork)
   * [iTunes / Apple Music on macOS](#itunes--apple-music-on-macos)
   * [FFmpeg](#ffmpeg)
   * [AtomicParsley](#atomicparsley)
+
 
 # Supported Metadata
 
@@ -30,13 +31,17 @@ Genre | Genre | `genre` | `©gen` |  `GENRE`
 Release year | Year | `year` | `©day` | `YEAR`
 Description | Description | ? | ? | ?
 
+
 # Chapters
 
-There are two ways of adding chapters to your audiobooks, that Prologue supports: embedding chapter metadata into a media file or having an album with one media file for each chapter.
+There are two ways of adding chapters to your audiobooks, that Prologue supports: [embedding chapter metadata](#embedded-chapters) into a media file or having an album with [one media file for each chapter](#chapters-through-multiple-files).
 
 ## Embedded Chapters
 
-*TODO: info; embedded vs. multi-file*
+Some file formats like MP4 (.m4b) and MP3 support embedded chapters, i.e. storing chapter information like title and timestamps inside the media file.  
+This means you can have one file per audiobook without losing any chapter information.
+
+While this method has many advantages (like reducing redundant metadata), there are some technical details to look out for in order for Prologue to correctly identify the chapter information, as described in the following sections.
 
 ### M4B / MP4
 
@@ -50,12 +55,17 @@ There are two ways of adding chapters to your audiobooks, that Prologue supports
 
 *TODO*
 
-### Multi-file
+## Chapters through multiple files
 
-*TODO: desciption/info*
+If your audiobook consists of multiple media files that together form an album (like on MP3-CDs), Prologue will also recognise each individual file as a chapter.  
+Make sure to manage the metadata of every file accordingly, see "*(multi-file)*" tags under [Supported Metadata](#supported-metadata).
 
 Prologue also supports nested chapters (subchapters)!  
-By [embedding chapters](#embedded-chapters) in your multi-file-audiobook's tracks, you can further subdivide your chapters into subchapters. This can be useful for e.g. books that are structured into acts which also have chapters or for grouping multiple books of a series's season into a single audiobooks while still preserving the individual books' chapters.
+By [embedding chapters](#embedded-chapters) in your multi-file-audiobook's tracks, you can further subdivide your chapters into subchapters. This can be useful for:
+
+* Books that are structured into acts which also have chapters
+* Grouping multiple books of a series's season into a single audiobooks while still preserving the individual books' chapters
+
 
 # Cover artwork
 
