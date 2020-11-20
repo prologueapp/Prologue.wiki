@@ -82,7 +82,7 @@ There are many tools which allow you to embed an image into your media file, whi
 
 ## FFmpeg
 
-`ffmpeg -i <media file> -i <cover file> -map_metadata 0 -map 0:a -map 1 -c copy -disposition:1 attached_pic <new media output file>`
+`ffmpeg -i <media file> -i <cover file> -map 0:a -map 1 -c copy -disposition:1 attached_pic <new media output file>`
 
 Replace `<media file>`, `<cover file>` and `<new media output file>` with their respective file paths.  
 This command will create a new file containing the first audio stream and all\* metadata from the original media file plus the specified cover image, without re-encoding (i.e. without any quality loss). Previous embedded cover images will be replaced.
