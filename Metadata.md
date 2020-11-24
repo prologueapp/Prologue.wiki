@@ -29,7 +29,7 @@ Author *(optional override)* | Album artist | `album_artist` | `aART` | `ALBUMAR
 Narrator | Composer | `composer` | `©wrt` | `COMPOSER`
 Genre | Genre | `genre` | `©gen` |  `GENRE`
 Release year | Year | `year` | `©day` | `YEAR`
-Description | Description | ? | ? | ?
+Description | Description | `description` | `desc` | ?
 
 
 # Chapters
