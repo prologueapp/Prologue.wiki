@@ -16,20 +16,23 @@ Table of Contents
 
 # Supported Metadata
 
-**Prologue** | **Tag Name** | **FFmetadata** | **MP4 atom** | **MP3 tag**
-:--|:--|:--|:--|:--
-Book title | Title | `title` | `©nam` | `TITLE`
-Book title *(multi-file)* | Album | `album` | `©alb` | `ALBUM`
-Chapter title *(multi-file)* | Title | `title` | `©nam` | `TITLE`
-Book sort-title | Sort-title | `sort_name` (`title-sort`) | `sonm` | `TITLESORT`
-Book sort-title *(multi-file)* | Sort-album | `sort_album` (`album-sort`) | `soal` | `ALBUMSORT`
-Chapter number *(multi-file)* | Track number | `track` | `trkn` | `TRACK`
-Author | Artist | `artist` | `©ART` | `ARTIST`
-Author *(optional override)* | Album artist | `album_artist` | `aART` | `ALBUMARTIST`
-Narrator | Composer | `composer` | `©wrt` | `COMPOSER`
-Genre | Genre | `genre` | `©gen` |  `GENRE`
-Release year | Year | `year` | `©day` | `YEAR`
-Description | Description | `description` | `desc` | ?
+**Prologue** | **Tag Name** | **FFmetadata** | **MP4 atom** | **Mp3tag** | **ID3v2**
+:--|:--|:--|:--|:--|:--
+Book title | Title | `title` | `©nam` | `TITLE` | `TIT2`
+Book title *(multi-file)* | Album | `album` | `©alb` | `ALBUM` | `TALB`
+Chapter title *(multi-file)* | Title | `title` | `©nam` | `TITLE` | `TIT2`
+Book sort-title | Sort-title | `sort_name` (`title-sort`) | `sonm` | `TITLESORT` | `TSOT`
+Book sort-title *(multi-file)* | Sort-album | `sort_album` (`album-sort`) | `soal` | `ALBUMSORT` | `TSOA`
+Chapter number *(multi-file)* | Track number | `track` | `trkn` | `TRACK` | `TRCK`
+Author | Artist | `artist` | `©ART` | `ARTIST` | `TPE1`
+Author *(optional override)* | Album artist | `album_artist` | `aART` | `ALBUMARTIST` | `TPE2`
+Narrator | Composer | `composer` | `©wrt` | `COMPOSER` | `TCOM`
+Genre | Genre | `genre` | `©gen` | `GENRE` | `TCON`
+Release date **\*** | Date | `date` | `©day` | `YEAR` | `TDRC`/`TYER`
+Description | Description | `description` (MP4)<br/>`TIT3` (MP3) | `desc` | `SUBTITLE` | `TIT3`
+
+**\*** When being as precise as possible the ISO 8601 format of the string is `yyyy-MM-ddTHH:mm:ss` (in UTC), but the precision may be reduced by removing as many time indicators as wanted.  
+Hence valid timestamps are `yyyy`, `yyyy-MM`, `yyyy-MM-dd`, `yyyy-MM-ddTHH`, `yyyy-MM-ddTHH:mm` and `yyyy-MM-ddTHH:mm:ss`.
 
 
 # Chapters
